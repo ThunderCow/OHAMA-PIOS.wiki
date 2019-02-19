@@ -5,7 +5,7 @@ To start working orderly in the project, we need to
 2. make a script and write codes.<br> 
 3. run it.<br>
 
-We have already done the previous procedures after that we connected a temperature sensor to the raspberry pi and wrote some codes relating to that after importing senseHat and datetime, for example [sense_data.append("%.2f" % sense.get_temperature())] . Thus, we checked out temperature, humidity and pressure. 
+We have already done the previous procedures after that we connected a temperature sensor to the raspberry pi and wrote some codes relating to that after importing senseHat and datetime, for example <b>[sense_data.append("%.2f" % sense.get_temperature())]</b> . Thus, we checked out temperature, humidity and pressure. 
 
 <h4>Installing Node.JS</h4>
 The next step was to install Node.JS and upgrade it on the Raspberry Pi. Then, we installed OpenMCT after that we configured it.
