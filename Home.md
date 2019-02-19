@@ -5,4 +5,6 @@ To start working orderly in the project, we need to
  
 2. make a script and write codes. 
 
-3. run it. 
+3. run it.
+
+We have already done the previous procedures after that we connected a temperature sensor to the raspberry pi and wrote some codes relating to that. Thus, we checked out temperature, humidity and pressure 
