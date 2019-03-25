@@ -17,3 +17,9 @@ We install plot.ly for having the possibility to run a local server that can sho
 sudo pip install plotly
 ```
 
+<h3>Installing dash libraries:</h3>
+After installing plot.ly, one need to install some libraries in order to import and use them.
+
+```sh
+pip install dash-core-components
+```
