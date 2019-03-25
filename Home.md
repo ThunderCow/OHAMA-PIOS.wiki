@@ -7,7 +7,7 @@ To start working orderly in the project, we need to
 
 We have already done the previous procedures after that we connected a temperature sensor to the raspberry pi and wrote some codes relating to that after importing senseHat and datetime, for example <b> sense_data.append("%.2f" % sense.get_temperature()) </b> . Thus, we checked out temperature, humidity and pressure. 
 
-********### Installing plotly****** **
+ Installing**** plotly
 
 We install plot.ly for having the possibility to run a local-server that can show us an web interface, this will allow us to present that sensor data.
 
