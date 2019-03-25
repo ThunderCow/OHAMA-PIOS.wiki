@@ -1,6 +1,6 @@
-#Welcome to the OHAMA-PIOS wiki!
+<h1>Welcome to the OHAMA-PIOS wiki!</h1>
 
-##Temperature test:
+<h2>Temperature test:</h2>
 
 To start working orderly in the project, we need to 
 1. set up Raspberry pi.<br>
