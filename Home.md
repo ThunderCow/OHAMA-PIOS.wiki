@@ -9,7 +9,7 @@ We have already done the previous procedures after that we connected a temperatu
 
 **Installing plotly:**
 
-We install plot.ly for having the possibility to run a local-server that can show us an web interface, this will allow us to present that sensor data.
+We install plot.ly for having the possibility to run a local-server that can show us a web interface, this will allow us to present that sensor data.
 
-"sudo pip install plotly
+"sudo pip install plotly"
 
