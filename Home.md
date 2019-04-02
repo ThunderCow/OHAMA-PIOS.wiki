@@ -24,4 +24,10 @@ We install plot.ly for having the possibility to run a local-server that can sho
 
 "pip install dash-daq==0.1.0"
 
+**Installing dash:** 
+
+We have installed dash by plotly for having a web dashboard to present the data as graphics. This can show us the values as numbers with interactive graphics. 
+
+"pip install dash==0.39.0"  
+"pip install dash-daq==0.1.0"   
 
