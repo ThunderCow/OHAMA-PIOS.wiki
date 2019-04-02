@@ -29,5 +29,9 @@ We install plot.ly for having the possibility to run a local-server that can sho
 We have installed dash by plotly for having a web dashboard to present the data as graphics. This can show us the values as numbers with interactive graphics. 
 
 "pip install dash==0.39.0"  
-"pip install dash-daq==0.1.0"   
+"pip install dash-daq==0.1.0" 
+
+**Upgrading python:**
+
+Since python is already existed in the Raspberry pi, we have upgraded it because we use python codes to show data as values.    
 
