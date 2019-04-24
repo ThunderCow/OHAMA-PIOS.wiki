@@ -20,7 +20,7 @@ We have already done the previous procedures after that we connected a temperatu
 </details>
 
 <details>
-    <Summary font-size = family-large>Installation guidelines</Summary>
+    <Summary font-size = larger>Installation guidelines</Summary>
 Below are some python libraries that you need to install or upgrade before working on this project. So, follow the instructions and run the commands given below.<br>
 
 <br>**Installing plotly:**
