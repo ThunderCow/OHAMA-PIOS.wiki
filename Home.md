@@ -15,7 +15,7 @@ To start working orderly in the project, we need to
 
 
 <details>
-    <summary>Hidden</summary>
+    <summary>Hidden text</summary>
 We have already done the previous procedures after that we connected a temperature sensor to the raspberry pi and wrote some codes relating to that after importing senseHat and datetime, for example <b> sense_data.append("%.2f" % sense.get_temperature()) </b> . Thus, we checked out temperature, humidity, and pressure.
 </details>
 
