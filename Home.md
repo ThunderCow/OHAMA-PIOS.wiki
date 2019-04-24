@@ -18,7 +18,7 @@ We have already done the previous procedures after that we connected a temperatu
 <h2> Installation guidelines </h2>
 Below are some python libraries that you need to install or upgrade before working on this project. So, follow the instructions and run the commands given below.<br>
 
-**Installing plotly:**
+<br>**Installing plotly:**
 
 We install plot.ly for having the possibility to run a local server that can show us a web interface and present that sensor data.<br>
 Run these commands in command prompt or terminal to install plotly libraries:
