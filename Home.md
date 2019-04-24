@@ -43,5 +43,5 @@ Run the given commands to install dash:
 
 **Upgrading python:**
 
-Since python already exists in the Raspberry Pi, we have upgraded it because we use python codes to show data as values.    
+Since Raspbian already comes with Python (having older version), we have upgraded the version to use additional libraries as needed.    
 </details>
