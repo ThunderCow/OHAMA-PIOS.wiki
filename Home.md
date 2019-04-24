@@ -20,8 +20,7 @@ We have already done the previous procedures after that we connected a temperatu
 </details>
 
 <details>
-<Summary>
-<h2> Installation guidelines </h2> </Summary>
+    <Summary><h2> Installation guidelines </h2> </Summary>
 Below are some python libraries that you need to install or upgrade before working on this project. So, follow the instructions and run the commands given below.<br>
 
 <br>**Installing plotly:**
@@ -46,5 +45,4 @@ Run the given commands to install dash:
 **Upgrading python:**
 
 Since python already exists in the Raspberry Pi, we have upgraded it because we use python codes to show data as values.    
-
 </details>
