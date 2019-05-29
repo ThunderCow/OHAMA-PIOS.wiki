@@ -6,5 +6,5 @@ As discussed above, if you have any particular idea, thought or already experien
 
 <h2>Code Contribution</h2>
 First of all, you need to install the necessary tools which are required for this project.<br>
-This link <a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation>installation guide</a><br>
+This link <a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation">installation guide</a><br>
 Step by step instructions:<br>
