@@ -4,5 +4,5 @@ The project will cover different fields within Open Source. We have a plan to ha
 
 This wiki is used to get futher knownlegde towards the project, it contains quick guidelines on how to set it up for everyone how wants to contribute towards or fork the project.
 
-The project is made under the MIT License https://opensource.org/licenses/MIT
+The project is made under the <a href="https://opensource.org/licenses/MIT">MIT License</a>
 <h2>Want to enhance the project:</h2>
