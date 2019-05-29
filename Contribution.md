@@ -25,6 +25,9 @@ First of all, you need to install the necessary tools which are required for thi
   <li> Focus on high cohesion while limiting the coupling to a minium.</li>
   <li> Try to have as little code duplication as possible.</li>
   <ul>
+<b>Not sure how to contribute to an Open Source Project; No worries 👍 </b> here are some links you can follow them and learn how to start contributing on Github:<br>
+<a href="https://github.com/firstcontributions/first-contributions">Github first contribution</a><br>
+<a href="https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/">arkabat.com</a>
 <h3>- Standards</h3>
 The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.<br>
 <h3>-- Summary</h3>
