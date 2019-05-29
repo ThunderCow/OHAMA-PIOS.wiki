@@ -37,7 +37,7 @@ The team has set some standards (these are guidelines) we expect to be followed 
 <b>NB!</b>Changes should mainly be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
 
 <h3>- Branches</h3>
-In this repository there are two different types of branches:
+Morever, in this repository there are two different types of branches:
 <ol>
  <li>Master</li>
  <li>Issue / development branches</li>
