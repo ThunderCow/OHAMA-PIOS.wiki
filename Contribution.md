@@ -53,6 +53,6 @@ If somewhere you are stuck or need to discuss with us, you can create an issue. 
 <b>To work on an issue</b>
 <ul>
 <li>Send an email if you see an issue that you would like to work on. This way we will not have multiple people working at the same issue.</li>
-<li>If you have any further useful information on an issue you can use the comment function to let us know.</li>
+<li>If you have any further useful information on an issue you can use the comment field to let us know.</li>
 <li>Close the issue after it has been solved.</li>
 </ul>
