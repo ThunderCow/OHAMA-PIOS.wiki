@@ -44,7 +44,7 @@ Morever, in this repository there are two different types of branches:
 </ol>
 
 <h3> Issues </h3>
-If somewhere you are stuck or need to discuss an issue, you can create an issue. There are some instructions given below for creating an issue.<br>
+If somewhere you are stuck or need to discuss with us, you can create an issue. There are some instructions given below for creating an issue.<br>
 <b>Create an issue</b>
 <ul>
 <li>It includes a title and a description where you describe precisely what the issue is all about.</li>
