@@ -1,3 +1,6 @@
+<h2>Contribution Guide description</h2>
+Welcome to "Contribution page" we OHAMA Group are glad to have your contribution in this project. By following the given guidelines it will be an easier and more efficient process to develop this project further. We are looking help for further development of this project. Til now, we have tested in build sensors on SenseHAT module, however, we have a plan take it further into the development phase where we could test external sensors (i.e. gas, dust sensors and so on).<br>We are open to help and answer any query regarding this project.
+
 <h3>- Summary</h3>
 <ol>
  <li>Draft the contribution.</li>
@@ -6,7 +9,7 @@
  <li>Make a pull request from the branch to master for having a evaluation by another contributer.</li>
 </ol> 
 
-Changes should manily be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
+Changes should mainly be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
 
 <h3>- Branches</h3>
 In this repository there are two different types of branches:
