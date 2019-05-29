@@ -22,3 +22,5 @@ Run the given commands to install dash: "pip install dash==0.39.0"
 Upgrading python:
 
 Since Raspbian already comes with Python (having older version), we have upgraded the version to use additional libraries as needed.
+
+For showing the presentation of the data, you will need to have a browser capable for it, use your own flavor. 
