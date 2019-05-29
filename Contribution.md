@@ -5,9 +5,9 @@ Welcome to <b>"Contribution page"</b> we <b>OHAMA Group</b> would be glad to hav
 As discussed above, if you have any particular idea, thought or already experienced such a project that would be helpful, contact us on given details. One thing you bear in your mind that the purpose of this project is to facilitate people and give them the best. At the same time, the project will also be acted as a guide for future students or developers within Open Source. 
 
 <h2>Code Contribution</h2>
-First of all, you need to install the necessary tools which are required for this project. Click here <a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation>Installation Guide</a>.<br>
+First of all, you need to install the necessary tools which are required for this project.<br>Click here<a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation>Installation Guide</a>.<br>
 Step by step instructions:<br>
-<ul>
+<ol>
 <li>Fork the project and clone it locally.</li>
 <li>Create an upstream remote and sync your local copy before you branch.</li>
 <li>Branch for each separate piece of work.</li>
@@ -15,7 +15,7 @@ Step by step instructions:<br>
 <li>Push to your origin repository.</li>
 <li>Create a new pull request.</li>
 <li>Respond to any code review feedback.</li>
-</ul>
+</ol>
 <h4> -- Code standards</h4>
   These standards should be considered when coding.<br>
   <ul>
@@ -24,8 +24,6 @@ Step by step instructions:<br>
   <li> Focus on high cohesion while limiting the coupling to a minium.</li>
   <li> Try to have as little code duplication as possible.</li>
   <ul>
-
-
 <h3>- Summary</h3>
 <ol>
  <li>Draft the contribution.</li>
@@ -42,7 +40,6 @@ In this repository there are two different types of branches:
  <li>Master</li>
  <li>Issue / development branches</li>
 </ol>
-
 <h3>- Standards</h3>
 The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.
 
