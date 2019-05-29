@@ -17,7 +17,7 @@ First of all, you need to install the necessary tools which are required for thi
 <li>Create a new pull request.</li>
 <li>Respond to any code review feedback.</li>
 </ol>
-<h3> -- Code standards</h4>
+<h3> -- Code standards</h3>
   These standards should be considered when coding for this project.<br>
   <ul>
   <li> Classes, methodes, functions and variables should have a descriptive name.</li>
