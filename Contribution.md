@@ -24,7 +24,7 @@ First of all, you need to install the necessary tools which are required for thi
   <li> Document what the different parts of the code does.</li>
   <li> Focus on high cohesion while limiting the coupling to a minium.</li>
   <li> Try to have as little code duplication as possible.</li>
-  <ul><br>
+  <ul>
 <h3>- Standards</h3>
 The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.
 <h3>-- Summary</h3>
