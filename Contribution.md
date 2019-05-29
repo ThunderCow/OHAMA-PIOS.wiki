@@ -1,5 +1,3 @@
-Changes should manily be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
-
 <h3>- Summary</h3>
 <ol>
  <li>Draft the contribution.</li>
@@ -7,6 +5,8 @@ Changes should manily be pushed to a branch, this can be overruled in situations
  <li>Push the work to a development branch.</li>
  <li>Make a pull request from the branch to master for having a evaluation by another contributer.</li>
 </ol> 
+
+Changes should manily be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
 
 <h3>- Branches</h3>
 In this repository there are two different types of branches:
