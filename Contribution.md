@@ -7,39 +7,3 @@ As discussed above, if you have any particular idea, thought or already experien
 <h2>Code Contribution</h2>
 First of all, you need to install the necessary tools which are required for this project.<br>Click here<a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation>Installation Guide</a>.<br>
 Step by step instructions:<br>
-<ol>
-<li>Fork the project and clone it locally.</li>
-<li>Create an upstream remote and sync your local copy before you branch.</li>
-<li>Branch for each separate piece of work.</li>
-<li>Read the contribution guide, do the coding and write a descriptive commit message.</li>
-<li>Push to your origin repository.</li>
-<li>Create a new pull request.</li>
-<li>Respond to any code review feedback.</li>
-</ol>
-<h4> -- Code standards</h4>
-  These standards should be considered when coding.<br>
-  <ul>
-  <li> Classes, methodes, functions and variables should have a descriptive name.</li>
-  <li> Document what the different parts of the code does.</li>
-  <li> Focus on high cohesion while limiting the coupling to a minium.</li>
-  <li> Try to have as little code duplication as possible.</li>
-  <ul>
-<h3>- Summary</h3>
-<ol>
- <li>Draft the contribution.</li>
- <li>Review the contribution to follow the standard.</li>
- <li>Push the work to a development branch.</li>
- <li>Make a pull request from the branch to master for having a evaluation by another contributer.</li>
-</ol> 
-
-Changes should mainly be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
-
-<h3>- Branches</h3>
-In this repository there are two different types of branches:
-<ol>
- <li>Master</li>
- <li>Issue / development branches</li>
-</ol>
-<h3>- Standards</h3>
-The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.
-
