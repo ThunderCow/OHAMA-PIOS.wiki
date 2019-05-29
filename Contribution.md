@@ -9,23 +9,25 @@ First of all, you need to install the necessary tools which are required for thi
 <b>Step by step instructions:</b><br>
 
 <ol>
-<li>Fork the project and clone it locally.</li>
-<li>Create an upstream remote and sync your local copy before you branch.</li>
-<li>Branch for each separate piece of work.</li>
-<li>Read the contribution guide, do the coding and write a descriptive commit message.</li>
+<li>Fork this project and clone it locally.</li>
+<li>Create an upstream remote and sync your local copy before you branch it.</li>
+<li>Make a branch for each separate piece of work.</li>
+<li>Read the contribution guidelines, do the coding after finishing it, write a descriptive commit message.</li>
 <li>Push to your origin repository.</li>
 <li>Create a new pull request.</li>
 <li>Respond to any code review feedback.</li>
 </ol>
-<h4> -- Code standards</h4>
-  These standards should be considered when coding.<br>
+<h3> -- Code standards</h4>
+  These standards should be considered when coding for this project.<br>
   <ul>
   <li> Classes, methodes, functions and variables should have a descriptive name.</li>
   <li> Document what the different parts of the code does.</li>
   <li> Focus on high cohesion while limiting the coupling to a minium.</li>
   <li> Try to have as little code duplication as possible.</li>
-  <ul>
-<h3>- Summary</h3>
+  <ul><br>
+<h3>- Standards</h3>
+The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.
+<h3>-- Summary</h3>
 <ol>
  <li>Draft the contribution.</li>
  <li>Review the contribution to follow the standard.</li>
@@ -41,5 +43,3 @@ In this repository there are two different types of branches:
  <li>Master</li>
  <li>Issue / development branches</li>
 </ol>
-<h3>- Standards</h3>
-The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.
