@@ -41,7 +41,7 @@ The team has set some standards (these are guidelines) we expect to be followed 
  <li>Push the work to a development branch.</li>
  <li>Make a pull request from the branch to master for having a evaluation by another contributer.</li>
 </ol> 
-<b>NB!</b>Changes should mainly be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
+<b>NB!</b> Changes should mainly be pushed to a branch, this can be overruled in situations when pair-evaluation is done. 
 
 <h3>- Branches</h3>
 Morever, in this repository there are two different types of branches:
