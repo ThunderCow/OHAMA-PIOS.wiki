@@ -6,9 +6,7 @@ Below are some python libraries that you need to install or upgrade before worki
 
 ## Installing / Upgrading python:
 
-Since Raspbian already comes with Python (having older version), we have upgraded the version to use additional libraries as needed.
-
-For showing the presentation of the data, you will need to have a browser capable for it, use your own flavor. 
+Since Raspbian already comes with Python (having older version 2.x), we have upgraded the version to use additional libraries as needed that is uses the version 3.x.
 
 ### Installing plotly:
 
