@@ -45,3 +45,5 @@ Run the given commands to install dash:
 
 Since Raspbian already comes with Python (having older version), we have upgraded the version to use additional libraries as needed.    
 </details>
+
+<h2>Want to enhance the project:</h2>
