@@ -42,3 +42,17 @@ Morever, in this repository there are two different types of branches:
  <li>Master</li>
  <li>Issue / development branches</li>
 </ol>
+
+<h3> Issues </h3>
+If somewhere you are stuck or need to discuss an issue, you can create an issue. There are some instructions given below for creating an issue.<br>
+<b>Create an issue</b>
+<ul>
+<li>It includes a title and a description where you describe precisely what the issue is all about.</li>
+<li>If you are creating an issue and intend to work on it, you may assign yourself to the issue on the creation page.</li>
+</ul>
+<b>To work on an issue</b>
+<ul>
+<li>Send an email if you see an issue that you would like to work on. This way we will not have multiple people working at the same issue.</li>
+<li>If you have any further useful information on an issue you can use the comment function to let us know.</li>
+<li>Close the issue after it has been solved.</li>
+</ul>
