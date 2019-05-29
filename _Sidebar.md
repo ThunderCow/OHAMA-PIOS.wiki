@@ -1,4 +1,4 @@
- * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+ * [Home](https://github.com/ThunderCow/OHAMA-PIOS/wiki)
   * [Startup Guide](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Startup-guide)
   * [Installation](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
