@@ -12,7 +12,7 @@ As we already explained about choosing this project, there were reasons on how t
 <h3> Relevance <h3>
 
 <h3> Picking a version control</h3>
-Prior to start working on the project, it needed to select an appropriate system for version control. The first obvious choice was Git, since the group members were familiar with due to working on previous courses we had taken. As far as Git platform is concerned, we picked up Github as a working platform for this project. Github is the most popular and very much integrated for most of the projects related to Open Source. We did not think much about choosing other platforms due to already familiarity with it. Although, there are some serious issues among the community using Github platform. As they 
+Prior to start working on the project, it needed to select an appropriate system for version control. The first obvious choice was Git, since the group members were familiar with due to working on previous courses we had taken. As far as Git platform is concerned, we picked up Github as a working platform for this project. Github is the most popular and very much integrated for most of the projects related to Open Source. We did not think much about choosing other platforms due to already familiarity with it. Although, there were some rumors among the community using Github platform after taking up the ownership by Microsoft. As they were afraid of being this platform a business platform instead of an Open Source platform for all.
 
 <h3> Security and privacy</h3>
 This was an aspect needed to be taken into consideration while going forward with the project. Who has access to the data? How would the data be stored? Should we push the data into a cloud service?
