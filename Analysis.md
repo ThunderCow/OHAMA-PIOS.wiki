@@ -15,7 +15,7 @@ As we already explained about choosing this project, there were reasons on how t
 Prior to start working on the project, it needed to select an appropriate system for version control. The first obvious choice was Git, since the group members were familiar with due to working on previous courses we had taken. As far as Git platform is concerned, we picked up Github as a working platform for this project. Github is the most popular and very much integrated for most of the projects related to Open Source. We did not think much about choosing other platforms due to already familiarity with it. Although, there were some rumors among the community using Github platform after taking up the ownership by Microsoft. As they were afraid that Microsoft would try to monetize the data instead of letting this platform is an Open Source platform for all.
 
 <h3> Security and privacy</h3>
-This was an aspect needed to be taken into consideration while going forward with the project. Who has access to the data? How would the data be stored? Should we push the data into a cloud service?
-We decided in this way to keep it simple. Thus, the users can use the application offline. This ensures that unauthorised persons do not get access to the data.
+This was an aspect needed to be taken into consideration while going forward with the project. The questions such as <b>Who has access to the data? How would the data be stored? Should we push the data into a cloud service?</b>
+We decided in this way to keep it simple. Thus, users can use the application offline. This ensures that unauthorised persons do not get access to the data.
 For the storing part, we needed different sensors for reading in a CSV file. So, we could make a historical presentation over a given time-period. 
-For now, the project presents only the current readings, one can however read the historical data in the CSV file.
+For now, the project presents only the current readings, one can, however, read the historical data in the CSV file.
