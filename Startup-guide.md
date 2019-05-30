@@ -15,5 +15,7 @@ To fetch and install the necessary tools and libraries, one will need to connect
 <h4> Follow the steps</h4>
 If this is something for you, then follow the steps through <a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation">Installation guide</a> for getting up and running this project without any hurdle.
 
+<h4> Getting an issue</h4>
+If you find some difficulty during the process or something that is not understandable for you, you can create an issue here <a href="https://github.com/ThunderCow/OHAMA-PIOS/issues"> "Create new one"</a> on Github platform.
 
 
