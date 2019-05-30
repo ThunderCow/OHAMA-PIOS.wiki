@@ -32,7 +32,9 @@ ohama
 <p align=”justify”> 
 We have installed dash by plotly for having a web dashboard to present the data as graphics. This can show us the values as numbers with interactive graphics.
 </p>
+
 Run the given commands to install dash: 
+
 ```console
 ohama@tech:~$ v
 ohama
