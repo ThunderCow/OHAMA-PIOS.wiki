@@ -10,6 +10,7 @@ As we already explained about choosing this project, there were reasons on how t
 </p>
 
 <h3> Relevance <h3>
+Why are we doing this project? When we chose this kind of project, we had a plan to benefit many people regarding important issues that one experiences everyday. Making a platform with multiple values is no doubt useful specially when it contains many important values. Such a platform could be available in the markets, but the way we did it is not expensive and the codes used for programming it are open. Thus, everyone can use the codes or develop the project.  
 
 <h3> Picking a version control</h3>
 Prior to start working on the project, it needed to select an appropriate system for version control. The first obvious choice was Git, since the group members were familiar with due to working on previous courses we had taken. As far as Git platform is concerned, we picked up Github as a working platform for this project. Github is the most popular and very much integrated for most of the projects related to Open Source. We did not think much about choosing other platforms due to already familiarity with it. Although, there were some rumors among the community using Github platform after taking up the ownership by Microsoft. As they were afraid that Microsoft would try to monetize the data instead of letting this platform is an Open Source platform for all.
