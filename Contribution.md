@@ -1,18 +1,18 @@
 <h2>Contribution Guide description</h2>
-Welcome to <b>"Contribution page"</b> we <b>OHAMA Group</b> would be glad to have your contribution in this project. By following the given guidelines it will be easier and more efficient process to develop this project further. We are looking forward to having a contribution to the further development of this project. Til now, we have tested in build sensors on SenseHAT module, however, we have a plan to take it further into the development phase where we could test external sensors (i.e. gas, dust sensors and so on).<br>We are open to help and answer any query regarding this project.
+<p align=”justify”>Welcome to <b>"Contribution page"</b> we <b>OHAMA Group</b> would be glad to have your contribution in this project. By following the given guidelines it will be easier and more efficient process to develop this project further. We are looking forward to having a contribution to the further development of this project. Til now, we have tested in build sensors on SenseHAT module, however, we have a plan to take it further into the development phase where we could test external sensors (i.e. gas, dust sensors and so on).<br>We are open to help and answer any query regarding this project.</p>
 
 <h4>Not sure how to start</h4>
-if you are not very familiar how to contribute to an Open Source Project; No worries 👍. Here are some links you can follow and learn how to start contributing on Github:<br>
+<p align=”justify”>If you are not very familiar how to contribute to an Open Source Project; No worries 👍. Here are some links you can follow and learn how to start contributing on Github:<br></p>
 <ul>
 <li><a href="https://github.com/firstcontributions/first-contributions">Github first contribution</a></li>
 <li><a href="https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/">arkabat.com</a></li>
 </ul>
 
 <h2>Suggestion</h2>
-As discussed above, if you have any particular idea, thought or already experienced such a project that would be helpful, contact us on given details. One thing you should bear in mind that the purpose of this project is to facilitate people and give them the best. At the same time, the project will also be acted as a guide for future students or developers within Open Source. 
+<p align=”justify”>As discussed above, if you have any particular idea, thought or already experienced such a project that would be helpful, contact us on given details. One thing you should bear in mind that the purpose of this project is to facilitate people and give them the best. At the same time, the project will also be acted as a guide for future students or developers within Open Source.</p>
 
 <h2>Code Contribution</h2>
-First of all, you need to install the necessary tools which are required for this project. Click here <a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation">installation guide</a><br>
+<p align=”justify”>First of all, you need to install the necessary tools which are required for this project. Click here <a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation">installation guide</a><br></p>
 <b>Step by step instructions:</b><br>
 
 <ol>
@@ -35,7 +35,7 @@ First of all, you need to install the necessary tools which are required for thi
   </ul>
 
 <h3>- Standards</h3>
-The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.<br>
+<p align=”justify”>The team has set some standards (these are guidelines) we expect to be followed when contributing towards the project. These standards should be followed when reviewing a pull request before merging a branch into master.<br></p>
 
 <h3>-- Summary</h3>
 <ol>
