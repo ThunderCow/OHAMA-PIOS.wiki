@@ -1,4 +1,4 @@
-<h2>Startup guide</h2>
+<h2>Getting started the project</h2>
 
 For being able to start with the project, you will need a Raspberry PI with the SenseHat module.
 
