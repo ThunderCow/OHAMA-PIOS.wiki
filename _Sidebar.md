@@ -5,3 +5,4 @@
   * [Contribution](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Contribution)
   * [Analysis](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Analysis)
   * [Roadmap](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Roadmap)
+  * [References](https://github.com/ThunderCow/OHAMA-PIOS/wiki/References)
