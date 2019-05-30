@@ -6,6 +6,7 @@ if you are not very familiar how to contribute to an Open Source Project; No wor
 <ul>
 <li><a href="https://github.com/firstcontributions/first-contributions">Github first contribution</a></li>
 <li><a href="https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/">arkabat.com</a></li>
+</ul>
 
 <h2>Suggestion</h2>
 As discussed above, if you have any particular idea, thought or already experienced such a project that would be helpful, contact us on given details. One thing you bear in your mind that the purpose of this project is to facilitate people and give them the best. At the same time, the project will also be acted as a guide for future students or developers within Open Source. 
