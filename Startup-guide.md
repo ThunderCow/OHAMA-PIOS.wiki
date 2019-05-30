@@ -1,10 +1,17 @@
 <h2>Getting started the project</h2>
 
-For being able to start with the project, you will need a Raspberry PI with the SenseHat module.
+For being able to start with the project, you need:
+<ul>
+<li> a Raspberry Pi with the SenseHat module.</li>
+<li> Cables to connect the Rasberry Pi.</li>
+<li> A keyboard and mouse.</li>
+</ul>
 
-This project is tested with having Raspbian as the operating system, but it should also be compatible with other Debian-based operation systems.
+<b>Note</b>
+The project has been tested having Raspbian as the operating system, but it should also be compatible with other Debian-based operating systems.
 
-For having the Raspberry being able to fetch and install the necessary tool, one will need to connect it to the internet.
+<h4> Connect to Internet</h4>
+To fetch and install the necessary tools and libraries, one will need to connect it to the internet. This is because it needs some updating system libraries to run smoothly for this project.
 
 If this is something for you, then follow the steps in the <a href="https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation">Installation</a> for getting the up and running.
 
