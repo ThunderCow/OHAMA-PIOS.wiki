@@ -16,6 +16,6 @@ Prior to start working on the project, it needed to select an appropriate system
 
 <h3> Security and privacy</h3>
 This was an aspect needed to be taken into consideration while going forward with the project. The questions such as <b>Who has access to the data? How would the data be stored? Should we push the data into a cloud service?</b>
-We decided in this way to keep it simple. Thus, users can use the application offline. This ensures that unauthorised persons do not get access to the data.
-For the storing part, we needed different sensors for reading in a CSV file. So, we could make a historical presentation over a given time-period. 
+We decided in this way to keep our work simple. Thus, users can use the application offline. This ensures that unauthorised persons do not get access to the data.
+We then thought to store this data such that users could get the benefits from saving data into the one place, we gathered different sensors'data and at the same time, it saved all the readings in a CSV file. So, in this way, we could make a historical presentation over a given time-period. 
 For now, the project presents only the current readings, one can, however, read the historical data in the CSV file.
