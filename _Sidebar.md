@@ -3,5 +3,5 @@
   * [Installation](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Installation)
     * [Something else](https://github.com/ThunderCow/OHAMA-PIOS/wiki/)
   * [Contribution](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Contribution)
-  * [Analysis / Reflection](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Analysis)
+  * [Analysis](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Analysis)
   * [Roadmap](https://github.com/ThunderCow/OHAMA-PIOS/wiki/Roadmap)
