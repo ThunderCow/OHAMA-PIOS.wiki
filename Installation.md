@@ -14,18 +14,26 @@ We install plot.ly for having the possibility to run a local server that can sho
 Run these commands in command prompt or terminal to install plotly libraries:
 
 ```console
-foo@bar:~$ whoami
-foo
+ohama@tech:~$ pip install dash-core-components==0.44.0
+ohama
 ```
-"pip install dash-core-components==0.44.0"
 
-"pip install dash-table==3.6.0"
+```console
+ohama@tech:~$ pip install dash-table==3.6.0
+ohama
+```
 
-"pip install dash-daq==0.1.0"
+```console
+ohama@tech:~$ pip install dash-daq==0.1.0
+ohama
+```
 
 ## Installing dash:
 
 We have installed dash by plotly for having a web dashboard to present the data as graphics. This can show us the values as numbers with interactive graphics.
 
-Run the given commands to install dash: "pip install dash==0.39.0"
-"pip install dash-daq==0.1.0"
+Run the given commands to install dash: 
+```console
+ohama@tech:~$ v
+ohama
+```
