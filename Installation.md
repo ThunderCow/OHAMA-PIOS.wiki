@@ -13,6 +13,7 @@ Since Raspbian already comes with Python (having older version 2.x), we have upg
 We install plot.ly for having the possibility to run a local server that can show us a web interface and present that sensor data.
 Run these commands in command prompt or terminal to install plotly libraries:
 </P>
+
 ```console
 ohama@tech:~$ pip install dash-core-components==0.44.0
 ohama
