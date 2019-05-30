@@ -37,6 +37,6 @@ We have installed dash by plotly for having a web dashboard to present the data 
 Run the given commands to install dash: 
 
 ```console
-ohama@tech:~$ v
+ohama@tech:~$ pip install dash==0.39.0
 ohama
 ```
